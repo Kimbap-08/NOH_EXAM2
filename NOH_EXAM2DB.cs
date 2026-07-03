@@ -12,8 +12,7 @@ namespace NOH_EXAM2
     public class NOH_EXAM2DB
     {
 
-        private readonly string connectionString =
-           @"Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=NOH_EXAM2DB;Integrated Security=True;Connect Timeout=30;Encrypt=False;Trust Server Certificate=False;Application Intent=ReadWrite;Multi Subnet Failover=False;";
+        private readonly string connectionString = @"Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=ClinicDeviceDB;Integrated Security=True;Connect Timeout=30;Encrypt=False;Trust Server Certificate=False;";
 
         public void RegisterDevice(string deviceID, string deviceName, int batteryLife, int wardNumber, string deviceType, string specialAttribute)
         {

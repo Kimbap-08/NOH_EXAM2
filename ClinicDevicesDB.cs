@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 
 namespace NOH_EXAM2
 {
-    public class NOH_EXAM2DB
+    public class ClinicDevicesDB
     {
 
         private readonly string connectionString = @"Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=ClinicDeviceDB;Integrated Security=True;Connect Timeout=30;Encrypt=False;Trust Server Certificate=False;";

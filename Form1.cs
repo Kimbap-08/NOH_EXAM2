@@ -3,7 +3,7 @@ namespace NOH_EXAM2
     public partial class Form1 : Form
     {
 
-        private NOH_EXAM2DB db = new NOH_EXAM2DB();
+        private ClinicDevicesDB db = new ClinicDevicesDB();
 
         public Form1()
         {
